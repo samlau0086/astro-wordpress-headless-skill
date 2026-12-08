@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astro WordPress Headless Builder"
+  short_description: "Guide, build and deploy Astro + WordPress websites"
+  default_prompt: "Use $astro-wordpress-headless to guide my website project from requirements and visual direction through Astro/WordPress implementation, testing and deployment. Ask only the questions needed before coding."
