@@ -253,6 +253,10 @@ Adapt to the existing repository. Do not impose a new folder structure when a so
 - Keep components reusable and focused.
 - Separate content/data fetching from presentation.
 - Define consistent design tokens and responsive breakpoints.
+- 前端可见文字的计算后字号不得小于 16 CSS px；通过字号 token 和实际渲染结果检查，不依赖浏览器默认值。用户明确要求更大字号时遵循其要求。
+- 同一行中属于同一视觉组的元素保持垂直居中；需要整体居中的区域在可用宽度内水平居中。使用 Flexbox/Grid 等布局方式和一致的间距，避免依靠空格或文字字符微调位置；保留有意的非居中设计和内容对齐需求。
+- 菜单文字与右侧 dropdown 图标使用同一对齐容器，确保图标与文字视觉上的垂直中心一致；展开、收起及不同字号和视口下均需检查。
+- 功能性图标优先使用项目现有 SVG 图标或图标组件，保持尺寸、描边和颜色一致；不要用 Unicode 字符、emoji 或普通文字模拟图标。仅在项目约束或用户明确要求时例外，并保证可访问名称和装饰性图标的语义正确。
 - Use semantic HTML, keyboard-accessible interactions and visible focus states.
 - Build responsive layouts from small screens upward where appropriate.
 - Avoid shipping unnecessary client-side JavaScript.
@@ -441,7 +445,11 @@ Review in small batches (usually 3–5 issues):
 - Are CTAs visible and meaningful?
 - Are interactions understandable and accessible?
 - Are desktop and mobile both polished?
+- 在相关桌面和移动视口检查实际渲染：菜单文字与 dropdown 图标是否垂直居中，同一视觉组的同行元素是否对齐，需要居中的区域是否水平居中；检查长文字和菜单展开/收起状态。
+- 检查可见文字的计算后字号是否至少为 16 CSS px，确认功能性图标优先使用 SVG 或项目现有图标组件。
 - Are there broken images, overflow, overlap or layout shifts?
+
+对本次修改涉及的页面和组件执行上述检查并修复发现的问题；无法运行或查看页面时，说明未验证的范围，不得仅凭源码宣称视觉验收通过。
 
 When the user requests a small correction, change only the relevant area. Do not redesign the whole site or replace working components without reason.
 
