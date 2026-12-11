@@ -139,6 +139,8 @@ The page should tell a coherent story and support the visitor's decision. Avoid 
 
 ## Phase 4. Visual direction and reference analysis
 
+进行前端视觉设计或实现时，如环境提供 `design-taste-frontend` skill，应优先结合使用。阅读其当前的 `SKILL.md`，并仅按当前页面需要查阅相关参考资料和工具；不要复制其 starter 项目或替换本项目的 Astro/Tailwind 架构。其视觉方向、页面构图、真实素材、动效及浏览器验收流程用于补充下方的实现规范。保留用户确认的品牌与内容、无障碍要求、本项目约束及本 skill 的要求；若检查规则不兼容，应说明原因，不要为通过检查而削弱项目要求。若该 skill 不可用，继续遵循本阶段和 Phase 8，并如实说明无法运行 taste-skill 专属检查。集成边界和使用方式见 `references/frontend-visual-design.md`。
+
 When the user provides websites, screenshots, brand assets or competitor references:
 
 1. Inspect the actual references where accessible.

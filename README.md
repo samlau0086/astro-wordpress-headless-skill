@@ -26,6 +26,8 @@
 
 前端开发与视觉验收要求可见文字计算后字号不小于 16 CSS px，检查菜单文字与 dropdown 图标的垂直对齐、同行元素和居中区域的布局，并优先使用现有 SVG 图标或图标组件。应在实际渲染的相关桌面和移动视口中验证；无法验证时明确报告范围。
 
+具体页面的视觉设计与实现优先结合环境中可用的 `design-taste-frontend`（taste-skill），同时保持本项目 Astro + Tailwind 架构，并以用户确认的品牌、素材、功能和可访问性要求为准。集成边界和使用方式见 [`references/frontend-visual-design.md`](references/frontend-visual-design.md)。
+
 ## 插件代码存放位置
 
 本 skill 区分以下三类内容：
